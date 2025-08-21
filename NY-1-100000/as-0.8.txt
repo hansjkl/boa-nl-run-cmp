@@ -1,0 +1,13 @@
+GOAL [985818,1286024] [1021.112915,1105.800781] nsolutions:0 expanded:131511 generated:191884 heapsize:22495 pruned:37878
+GOAL [987667,1279739] [1021.302612,1103.767334] nsolutions:1 expanded:132681 generated:193302 heapsize:19106 pruned:41514
+GOAL [990107,1270686] [1021.482361,1100.805908] nsolutions:2 expanded:133457 generated:194143 heapsize:16038 pruned:44646
+GOAL [991956,1264401] [1021.667053,1098.758667] nsolutions:3 expanded:134037 generated:194862 heapsize:13378 pruned:47444
+GOAL [993921,1262370] [1022.275146,1098.233154] nsolutions:4 expanded:135295 generated:196285 heapsize:7047 pruned:53939
+GOAL [995321,1256719] [1022.333191,1096.359375] nsolutions:5 expanded:135385 generated:196386 heapsize:6667 pruned:54329
+GOAL [997286,1254688] [1022.939392,1095.831299] nsolutions:6 expanded:136085 generated:197070 heapsize:3667 pruned:57312
+GOAL [998944,1251204] [1023.291931,1094.752197] nsolutions:7 expanded:136337 generated:197317 heapsize:2617 pruned:58356
+GOAL [1000909,1249173] [1023.896362,1094.222168] nsolutions:8 expanded:136563 generated:197484 heapsize:1342 pruned:59571
+GOAL [1009373,1244426] [1026.848145,1093.365845] nsolutions:9 expanded:137416 generated:198382 heapsize:215 pruned:60742
+GOAL [1011338,1242395] [1027.447998,1092.832764] nsolutions:10 expanded:137668 generated:198674 heapsize:206 pruned:60790
+GOAL [1046211,1229346] [1040.027344,1091.575928] nsolutions:11 expanded:138321 generated:199294 heapsize:7 pruned:60955
+nsolutions:12 Runtime(ms):114.403999 Generated: 199294 statexpanded1:138321

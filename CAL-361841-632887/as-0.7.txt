@@ -1,0 +1,2 @@
+GOAL [10068440,10888729] [3211.098633,3261.789307] nsolutions:0 expanded:95749 generated:123943 heapsize:8781 pruned:19413
+nsolutions:1 Runtime(ms):578.315979 Generated: 123943 statexpanded1:95749

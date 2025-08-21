@@ -1,0 +1,8 @@
+GOAL [991956,1264401] [1034.515625,1085.910034] nsolutions:0 expanded:57920 generated:84041 heapsize:9469 pruned:16652
+GOAL [995321,1256719] [1034.670898,1084.021729] nsolutions:1 expanded:58216 generated:84354 heapsize:8414 pruned:17723
+GOAL [997286,1254688] [1035.088013,1083.682617] nsolutions:2 expanded:58537 generated:84632 heapsize:5726 pruned:20367
+GOAL [998944,1251204] [1035.202026,1082.842163] nsolutions:3 expanded:58688 generated:84779 heapsize:5105 pruned:20983
+GOAL [1000909,1249173] [1035.617310,1082.501221] nsolutions:4 expanded:58793 generated:84858 heapsize:3316 pruned:22745
+GOAL [1009373,1244426] [1037.934448,1082.279541] nsolutions:5 expanded:59579 generated:85695 heapsize:453 pruned:25658
+GOAL [1011338,1242395] [1038.345459,1081.935303] nsolutions:6 expanded:59651 generated:85753 heapsize:330 pruned:25766
+nsolutions:7 Runtime(ms):83.776001 Generated: 86020 statexpanded1:59967
